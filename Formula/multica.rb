@@ -5,20 +5,20 @@
 class Multica < Formula
   desc "Multica CLI — local agent runtime and management tool for the Multica platform"
   homepage "https://github.com/quboqin/multica"
-  version "0.10.1"
+  version "0.10.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/quboqin/multica/releases/download/v0.10.1/multica-cli-0.10.1-darwin-amd64.tar.gz"
-      sha256 "35b77e4f5ca3972a358aaf83ccfa51ea9c8667670be67e9841581a6ab69b177c"
+      url "https://github.com/quboqin/multica/releases/download/v0.10.2/multica-cli-0.10.2-darwin-amd64.tar.gz"
+      sha256 "45fac9b150b44177af5103ff6d18d73bd66c1e8b3bb24f0560b1e5003b443bfe"
 
       define_method(:install) do
         bin.install "multica"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/quboqin/multica/releases/download/v0.10.1/multica-cli-0.10.1-darwin-arm64.tar.gz"
-      sha256 "96fc370fb5cb7f1b6265b534a8f60c445edf625ff2181136031563f57fe8a91f"
+      url "https://github.com/quboqin/multica/releases/download/v0.10.2/multica-cli-0.10.2-darwin-arm64.tar.gz"
+      sha256 "e74a344a8ea1994cce5aa3755b12440ce646148aefb187fc4060ffb34a43918e"
 
       define_method(:install) do
         bin.install "multica"
@@ -28,15 +28,15 @@ class Multica < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/quboqin/multica/releases/download/v0.10.1/multica-cli-0.10.1-linux-amd64.tar.gz"
-      sha256 "2ee3cc6990eb245bb3a38c65582d110aa899e564e0a237f2c151f60074688433"
+      url "https://github.com/quboqin/multica/releases/download/v0.10.2/multica-cli-0.10.2-linux-amd64.tar.gz"
+      sha256 "7a48962e1dcb7c5e022aeefe92b3bc0c8aba4cee0cc0de841e9681f556041512"
       define_method(:install) do
         bin.install "multica"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/quboqin/multica/releases/download/v0.10.1/multica-cli-0.10.1-linux-arm64.tar.gz"
-      sha256 "54a22c4544579ae3428b8bac7df9770af97003c7c33bf3b70afd4806faa01571"
+      url "https://github.com/quboqin/multica/releases/download/v0.10.2/multica-cli-0.10.2-linux-arm64.tar.gz"
+      sha256 "a0706db9f361bad1c79d7236556d41c57331c6291fe0e3a78dca17609ac9aad1"
       define_method(:install) do
         bin.install "multica"
       end
